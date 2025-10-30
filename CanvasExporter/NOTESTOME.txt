@@ -1,0 +1,13 @@
+// FOR PDF:
+
+const element = document.querySelector('.textbody'); // instead of body
+
+const opt = {
+  margin: 0.25, 
+  filename: 'page.pdf',
+  image: { type: 'jpeg', quality: 0.98 },
+  html2canvas: { scale: 2, useCORS: true },
+  jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+};
+
+html2pdf().set(opt).from(element).save();

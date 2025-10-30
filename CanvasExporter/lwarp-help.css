@@ -1,0 +1,36 @@
+.spacer {
+  height: var(--space, 1rem);
+}
+
+.file-header {
+  display: flex;
+  justify-content: space-between;  /* left, center, right alignment */
+  align-items: flex-start;         /* top align text */
+  width: 100%;                     /* full container width */
+  box-sizing: border-box;          /* include padding in total width */
+  font-weight: normal;
+  margin: 0;                       /* prevent external shift */
+}
+
+.file-header .left,
+.file-header .right {
+  font-size: 1rem;                 /* paragraph size */
+  font-weight: normal;
+  white-space: nowrap;             /* keep them on one line */
+}
+
+.file-header .center {
+  font-size: 2rem;               /* h2-ish size */
+  font-weight: normal;
+  text-align: center;
+  flex: 1;                         /* allow it to stretch */
+  position: relative;
+  top: 0.25rem;                    /* lower it slightly */
+  margin: 0;                       /* no auto margins messing layout */
+}
+
+.page-break {
+  display: block;
+  page-break-before: always;  /* Old browsers */
+  break-before: page;         /* Modern browsers */
+}
